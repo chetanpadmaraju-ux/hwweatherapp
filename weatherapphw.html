@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Weather App Homepage</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #1900f6;
+            background-image: radial-gradient(circle, white 1px, transparent 3px);
+            background-size: 40px 40px;
+            background-repeat: repeat;
+            background-position: top center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 36px;
+            color: rgb(135, 179, 81);
+            font-family: "Trebuchet MS", sans-serif;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #f0f8ff;
+        }
+
+        /* NEW: Container to put the two cards on opposite sides */
+        .cards-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin: 30px auto;
+        }
+
+        .weather-card,
+        .weather-card2 {
+            width: 400px;
+            border: 3px solid white;
+            border-radius: 20px;
+            background-image: linear-gradient(to bottom right, #1e90ff, #87cefa);
+            text-align: center;
+            padding: 15px;
+        }
+
+        .weather-icon {
+            font-size: 70px;
+            animation: floatCloud 3s infinite alternate;
+        }
+
+        /* Changed from #temperature to .temperature so both cards can use it */
+        .temperature {
+            font-size: 48px;
+            font-weight: bold;
+            color: #fffacd;
+        }
+
+        .details {
+            font-size: 18px;
+            color: white;
+        }
+
+        .forecast-section {
+            width: 600px;
+            margin: 0 auto;
+            /* Centres the forecast box underneath */
+            border: 3px solid white;
+            border-radius: 15px;
+            background-image: radial-gradient(circle, white, #add8e6);
+            color: #003366;
+            padding: 15px;
+        }
+
+        .forecast-title {
+            color: #003366;
+        }
+
+        .day {
+            border: 2px solid #4682b4;
+            font-size: 17px;
+            color: #003366;
+            padding: 8px;
+            margin: 10px 0;
+        }
+
+        h2,
+        h3 {
+            color: white;
+        }
+
+        @keyframes floatCloud {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(20px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Weather App Homepage</h1>
+
+    <p class="subtitle">
+        <strong><i>Check today's weather and plan your day better.</i></strong>
+    </p>
+
+    <!-- Wrapper puts Today's Weather on the left and Tomorrow's Weather on the right -->
+    <div class="cards-container">
+        <div class="weather-card">
+            <h2>Today's Weather</h2>
+
+            <div class="weather-icon">Cloud</div>
+
+            <p class="temperature">14°C</p>
+
+            <p class="details">City: London</p>
+            <p class="details">Condition: Partly Cloudy</p>
+            <p class="details">Humidity: 90%</p>
+            <p class="details">Wind Speed: 10-15 km/h</p>
+        </div>
+
+        <div class="weather-card2">
+            <h2>Tomorrow's Weather</h2>
+
+            <div class="weather-icon">Rain</div>
+
+            <p class="temperature">12°C</p>
+
+            <p class="details">City: London</p>
+            <p class="details">Condition: Rainy</p>
+            <p class="details">Humidity: 95%</p>
+            <p class="details">Wind Speed: 15-20 km/h</p>
+        </div>
+    </div>
+
+    <h2>Weekly Forecast</h2>
+
+    <div class="forecast-section">
+        <h3 class="forecast-title">Next 5 Days</h3>
+
+        <p class="day">Monday: Sunny - 5°C</p>
+        <p class="day">Tuesday: Cloudy - 8°C</p>
+        <p class="day">Wednesday: Rainy - 4°C</p>
+        <p class="day">Thursday: Windy - 6°C</p>
+        <p class="day">Friday: Stormy - 3°C</p>
+    </div>
+
+</body>
+
+</html>
